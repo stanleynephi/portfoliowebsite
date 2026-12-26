@@ -151,7 +151,7 @@ export function MobileNavigation() {
 
   return (
     <nav
-      className="fixed inset-x-3 bottom-4 z-[70] rounded-[24px] border border-white/70 bg-white/90 p-1.5 shadow-[0_12px_36px_rgba(23,24,22,0.18)] backdrop-blur-2xl md:hidden"
+      className="mobile-navigation fixed z-[70] rounded-[24px] border border-white/70 bg-white/90 p-1.5 shadow-[0_12px_36px_rgba(23,24,22,0.18)] backdrop-blur-2xl md:hidden"
       aria-label="Mobile navigation"
     >
       <div className="grid grid-cols-3 gap-1">

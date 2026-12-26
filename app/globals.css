@@ -14,9 +14,25 @@
 }
 
 html {
-  scroll-padding-bottom: 96px;
+  scroll-padding-bottom: calc(96px + env(safe-area-inset-bottom, 0px));
   scroll-padding-top: 112px;
   scroll-behavior: smooth;
+}
+
+.mobile-navigation {
+  left: max(12px, env(safe-area-inset-left, 0px));
+  right: max(12px, env(safe-area-inset-right, 0px));
+  bottom: max(8px, env(safe-area-inset-bottom, 0px));
+}
+
+.mobile-contact-clearance {
+  padding-bottom: calc(8rem + env(safe-area-inset-bottom, 0px));
+}
+
+@media (min-width: 48rem) {
+  .mobile-contact-clearance {
+    padding-bottom: 6rem;
+  }
 }
 
 body {

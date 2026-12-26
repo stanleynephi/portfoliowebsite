@@ -72,7 +72,7 @@ export default function ContactSection() {
 
   return (
     <section
-      className="mx-auto w-[calc(100%-32px)] max-w-[1400px] scroll-mt-30 py-16 sm:w-[calc(100%-48px)] sm:py-24"
+      className="mobile-contact-clearance mx-auto w-[calc(100%-32px)] max-w-[1400px] scroll-mt-30 py-16 sm:w-[calc(100%-48px)] sm:py-24"
       id="contact"
       aria-labelledby={headingId}
     >
