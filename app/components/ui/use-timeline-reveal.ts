@@ -8,9 +8,7 @@ export default function useTimelineReveal(itemCount: number) {
 
   useEffect(() => {
     const list = listRef.current
-    if (!list || window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
-      return
-    }
+    if (!list) return
 
     const items = Array.from(
       list.querySelectorAll<HTMLElement>("[data-experience-index]"),

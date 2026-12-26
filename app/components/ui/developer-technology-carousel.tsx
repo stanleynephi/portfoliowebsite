@@ -13,7 +13,6 @@ import {
   siWordpress,
   type SimpleIcon,
 } from "simple-icons"
-import { useEffect, useState } from "react"
 
 type Technology = {
   name: string
@@ -50,7 +49,7 @@ function TechnologyCard({ name, icon, monogram }: Technology) {
         ) : (
           <span
             aria-hidden="true"
-            className="font-mono text-3xl font-bold text-[#68217a]"
+            className="font-mono text-3xl font-bold text-[#4b5563]"
           >
             {monogram}
           </span>
@@ -62,61 +61,32 @@ function TechnologyCard({ name, icon, monogram }: Technology) {
 }
 
 export default function DeveloperTechnologyCarousel() {
-  const [prefersReducedMotion, setPrefersReducedMotion] = useState(false)
-
-  useEffect(() => {
-    const motionPreference = window.matchMedia(
-      "(prefers-reduced-motion: reduce)",
-    )
-    const updateMotionPreference = () => {
-      setPrefersReducedMotion(motionPreference.matches)
-    }
-
-    updateMotionPreference()
-    motionPreference.addEventListener("change", updateMotionPreference)
-
-    return () => {
-      motionPreference.removeEventListener("change", updateMotionPreference)
-    }
-  }, [])
-
   return (
     <div
       aria-label="Developer technologies"
       className="mx-auto max-w-[1200px]"
       role="region"
     >
-      {prefersReducedMotion ? (
-        <ul
-          aria-label="Developer technologies"
-          className="m-0 grid list-none grid-cols-2 gap-4 p-0 sm:grid-cols-3 lg:grid-cols-4"
-        >
-          {technologies.map((technology) => (
-            <TechnologyCard {...technology} key={technology.name} />
-          ))}
-        </ul>
-      ) : (
-        <div className="technology-marquee overflow-hidden">
-          <div className="technology-marquee-track flex w-max">
-            <ul
-              aria-label="Developer technologies"
-              className="m-0 flex w-max shrink-0 list-none gap-4 pr-4"
-            >
-              {technologies.map((technology) => (
-                <TechnologyCard {...technology} key={technology.name} />
-              ))}
-            </ul>
-            <ul
-              aria-hidden="true"
-              className="m-0 flex w-max shrink-0 list-none gap-4 pr-4"
-            >
-              {technologies.map((technology) => (
-                <TechnologyCard {...technology} key={technology.name} />
-              ))}
-            </ul>
-          </div>
+      <div className="technology-marquee overflow-hidden">
+        <div className="technology-marquee-track flex w-max">
+          <ul
+            aria-label="Developer technologies"
+            className="m-0 flex w-max shrink-0 list-none gap-4 pr-4"
+          >
+            {technologies.map((technology) => (
+              <TechnologyCard {...technology} key={technology.name} />
+            ))}
+          </ul>
+          <ul
+            aria-hidden="true"
+            className="m-0 flex w-max shrink-0 list-none gap-4 pr-4"
+          >
+            {technologies.map((technology) => (
+              <TechnologyCard {...technology} key={technology.name} />
+            ))}
+          </ul>
         </div>
-      )}
+      </div>
     </div>
   )
 }

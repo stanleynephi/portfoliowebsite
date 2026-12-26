@@ -6,7 +6,7 @@ import useTimelineReveal from "./use-timeline-reveal"
 
 export type SchoolExperience = ExperienceCardData
 
-const ORANGE = "#d8431f"
+const GRAY = "#4b5563"
 const DARK = "#3d3d3d"
 const LOREM =
   "Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore"
@@ -53,7 +53,7 @@ export default function SchoolExperiences({
     useTimelineReveal(experienceCount)
 
   return (
-    <section className="overflow-x-clip bg-[#dcdcdc] px-6 py-10 font-sans text-[#222]">
+    <section className="overflow-x-clip bg-[#e5e7eb] px-6 py-10 font-sans text-[#222]">
       <h2
         className="mb-10 text-center text-[1.6rem] font-normal"
         id={headingId}
@@ -108,11 +108,11 @@ export default function SchoolExperiences({
                 )}
                 <span
                   className="absolute top-2 left-1/2 z-10 h-3.5 w-3.5 -translate-x-1/2 rounded-full border-[3px] border-[#f2f2f2] shadow-[0_0_0_1px_#c4c4c4]"
-                  style={{ backgroundColor: item.color ?? ORANGE }}
+                  style={{ backgroundColor: item.color ?? GRAY }}
                 />
               </div>
               <div
-                className={`col-start-2 row-start-1 transition-[opacity,translate] duration-1000 ease-out motion-reduce:translate-none motion-reduce:opacity-100 motion-reduce:transition-none ${cardColumn} ${isVisible ? "translate-x-0 opacity-100" : slideDirection}`}
+                className={`col-start-2 row-start-1 transition-[opacity,translate] duration-1000 ease-out ${cardColumn} ${isVisible ? "translate-x-0 opacity-100" : slideDirection}`}
                 style={{
                   transitionDelay: !isVisible
                     ? "0ms"

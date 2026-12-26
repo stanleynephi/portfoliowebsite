@@ -22,7 +22,7 @@ export default function ExperienceCard({ experience }: ExperienceCardProps) {
             {experience.program}
           </p>
         </div>
-        <p className="m-0 w-fit rounded-full bg-[#d8431f]/10 px-3 py-1 text-xs font-semibold text-[#9f3219]">
+        <p className="m-0 w-fit rounded-full bg-black/5 px-3 py-1 text-xs font-semibold text-[#4b5563]">
           {experience.period}
         </p>
       </div>

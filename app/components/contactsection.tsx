@@ -76,9 +76,9 @@ export default function ContactSection() {
       id="contact"
       aria-labelledby={headingId}
     >
-      <div className="grid min-w-0 gap-10 rounded-[32px] bg-[#171816] p-6 text-[#f7f7f4] sm:p-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14 lg:p-14">
+      <div className="grid min-w-0 gap-10 rounded-[32px] bg-black p-6 text-white sm:p-10 lg:grid-cols-[minmax(0,0.9fr)_minmax(0,1.1fr)] lg:gap-14 lg:p-14">
         <div className="flex min-w-0 flex-col items-start justify-center">
-          <p className="mb-5 font-mono text-[13px] font-bold tracking-[0.12em] text-[#f18a6f] uppercase">
+          <p className="mb-5 font-mono text-[13px] font-bold tracking-[0.12em] text-white/70 uppercase">
             Contact
           </p>
           <h2
@@ -96,7 +96,7 @@ export default function ContactSection() {
           {methods.map((method) => {
             const content = (
               <>
-                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#d8431f] text-white">
+                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#4b5563] text-white">
                   <ContactIcon icon={method.icon} />
                 </span>
                 <span className="min-w-0 flex-1">
@@ -119,7 +119,7 @@ export default function ContactSection() {
             )
 
             const className =
-              "group flex min-h-[76px] w-full min-w-0 items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.06] p-4 text-left no-underline transition-colors hover:border-white/20 hover:bg-white/[0.1] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#f18a6f]"
+              "group flex min-h-[76px] w-full min-w-0 items-center gap-4 rounded-2xl border border-white/10 bg-white/[0.06] p-4 text-left no-underline transition-colors hover:border-white/20 hover:bg-white/[0.1] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d1d5db]"
 
             return method.href ? (
               <a

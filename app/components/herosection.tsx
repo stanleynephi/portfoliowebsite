@@ -20,15 +20,10 @@ export default function HeroSection() {
     let targetProgress = 0
     const sourceDocumentTop =
       placeholder.getBoundingClientRect().top + window.scrollY
-    const prefersReducedMotion = window.matchMedia(
-      "(prefers-reduced-motion: reduce)",
-    ).matches
 
     const animateImage = () => {
       animationFrame = 0
-      currentProgress = prefersReducedMotion
-        ? targetProgress
-        : currentProgress + (targetProgress - currentProgress) * 0.18
+      currentProgress += (targetProgress - currentProgress) * 0.18
 
       if (Math.abs(targetProgress - currentProgress) < 0.001) {
         currentProgress = targetProgress

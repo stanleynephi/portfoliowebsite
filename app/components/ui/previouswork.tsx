@@ -19,7 +19,7 @@ export default function PreviousWorkSection() {
       <article className="rounded-2xl border border-black/10 bg-white/75 p-6 shadow-sm sm:p-8">
         <div className="flex flex-col gap-6 sm:flex-row sm:items-start sm:justify-between">
           <div className="max-w-3xl">
-            <p className="mb-2 font-mono text-xs font-bold tracking-[0.1em] text-[#9f3219] uppercase">
+            <p className="mb-2 font-mono text-xs font-bold tracking-[0.1em] text-[#4b5563] uppercase">
               Website · Landing pages
             </p>
             <h3 className="m-0 text-xl font-semibold text-[#171816]">
@@ -33,7 +33,7 @@ export default function PreviousWorkSection() {
           </div>
           <a
             aria-label="Visit NCOGA website (opens in a new tab)"
-            className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-xl bg-[#171816] px-4 text-sm font-semibold text-[#f7f7f4] no-underline transition-colors hover:bg-[#d8431f] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#d8431f]"
+            className="inline-flex min-h-11 shrink-0 items-center justify-center gap-2 rounded-xl bg-black px-4 text-sm font-semibold text-white no-underline transition-colors hover:bg-[#4b5563] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#4b5563]"
             href="https://www.ncoga.com/"
             rel="noreferrer"
             target="_blank"

@@ -18,7 +18,7 @@ export default function SkillsCard({ skills }: SkillsCardProps) {
   const dialogTitleId = useId()
 
   return (
-    <article className="relative rounded-2xl border border-black/10 bg-white/75 p-5 shadow-sm backdrop-blur-sm transition-[scale,box-shadow] duration-300 ease-out hover:z-10 hover:scale-[1.03] hover:shadow-lg motion-reduce:transition-none motion-reduce:hover:scale-100 sm:p-6">
+    <article className="relative rounded-2xl border border-black/10 bg-white/75 p-5 shadow-sm backdrop-blur-sm transition-[scale,box-shadow] duration-300 ease-out hover:z-10 hover:scale-[1.03] hover:shadow-lg sm:p-6">
       <header className="mb-5">
         <h3 className="m-0 text-lg font-semibold text-[#171816]">
           {skills.title}
@@ -30,7 +30,7 @@ export default function SkillsCard({ skills }: SkillsCardProps) {
       <button
         aria-controls={dialogId}
         aria-haspopup="dialog"
-        className="flex w-full items-center justify-between rounded-lg py-2 text-left text-sm font-semibold text-[#9f3219] outline-offset-4 focus-visible:outline-2 focus-visible:outline-[#9f3219]"
+        className="flex w-full items-center justify-between rounded-lg py-2 text-left text-sm font-semibold text-[#4b5563] outline-offset-4 focus-visible:outline-2 focus-visible:outline-[#4b5563]"
         onClick={() => dialogRef.current?.showModal()}
         type="button"
       >
@@ -57,7 +57,7 @@ export default function SkillsCard({ skills }: SkillsCardProps) {
           </div>
           <form method="dialog">
             <button
-              className="rounded-lg px-3 py-2 text-sm font-semibold text-[#9f3219] outline-offset-4 focus-visible:outline-2 focus-visible:outline-[#9f3219]"
+              className="rounded-lg px-3 py-2 text-sm font-semibold text-[#4b5563] outline-offset-4 focus-visible:outline-2 focus-visible:outline-[#4b5563]"
               aria-label="Close skill details"
             >
               X
@@ -70,7 +70,7 @@ export default function SkillsCard({ skills }: SkillsCardProps) {
         >
           {skills.items.map((item, index) => (
             <li
-              className="rounded-full bg-[#d8431f]/10 px-3 py-1.5 text-sm font-medium text-[#9f3219]"
+              className="rounded-full bg-black/5 px-3 py-1.5 text-sm font-medium text-[#4b5563]"
               key={`${item}-${index}`}
             >
               {item}

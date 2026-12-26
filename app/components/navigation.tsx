@@ -12,7 +12,7 @@ const navigationItems = [
 type NavigationHref = (typeof navigationItems)[number]["href"]
 
 const talkButtonClassName =
-  "flex min-h-[52px] items-center justify-center rounded-xl bg-[#171816] px-5 text-sm font-bold text-[#f7f7f4] no-underline transition-transform hover:-translate-y-0.5 hover:shadow-[0_8px_20px_rgba(23,24,22,0.16)]"
+  "flex min-h-[52px] items-center justify-center rounded-xl bg-black px-5 text-sm font-bold text-white no-underline transition-transform hover:-translate-y-0.5 hover:shadow-[0_8px_20px_rgba(23,24,22,0.16)]"
 
 function useActiveSection() {
   const [activeHref, setActiveHref] = useState<NavigationHref>("#home")
@@ -101,7 +101,7 @@ export default function Navigation() {
       >
         <span
           id="profile-image-target"
-          className="flex h-10 w-10 items-center justify-center rounded-full bg-[#171816] font-mono text-[15px] text-[#f7f7f4]"
+          className="flex h-10 w-10 items-center justify-center rounded-full bg-black font-mono text-[15px] text-white"
           aria-hidden="true"
         >
           N
@@ -151,7 +151,7 @@ export function MobileNavigation() {
 
   return (
     <nav
-      className="fixed inset-x-3 bottom-4 z-[70] rounded-[24px] border border-white/70 bg-[#f7f7f4]/90 p-1.5 shadow-[0_12px_36px_rgba(23,24,22,0.18)] backdrop-blur-2xl md:hidden"
+      className="fixed inset-x-3 bottom-4 z-[70] rounded-[24px] border border-white/70 bg-white/90 p-1.5 shadow-[0_12px_36px_rgba(23,24,22,0.18)] backdrop-blur-2xl md:hidden"
       aria-label="Mobile navigation"
     >
       <div className="grid grid-cols-3 gap-1">
@@ -169,7 +169,7 @@ export function MobileNavigation() {
             <span
               className={`flex h-9 w-9 items-center justify-center rounded-full transition-colors ${
                 activeHref === item.href
-                  ? "bg-[#171816] text-[#f7f7f4] shadow-[0_8px_18px_rgba(23,24,22,0.2)]"
+                  ? "bg-black text-white shadow-[0_8px_18px_rgba(23,24,22,0.2)]"
                   : ""
               }`}
             >
